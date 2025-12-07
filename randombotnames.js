@@ -5,6 +5,7 @@ const Offsets =
 };
 
 const possibleBotNames = ["loky", "sahar", "mroc", "croc", "KTR", "Flickz", "Interlastic", "Mold in my balls", "tomar753", "terpy", "Hallo", "free leon", "ваня кек", "smw1", "Luna", "Hyra", "Juan Carlos", "Pituś", "Blast", "JordiTheCat", "TID_BOT_69", "Switly", "Tufa", "Trypix"];
+const base = Process.getModuleByName("libg.so").base;
 
 function getBotNames() {
     const shuffled = [...possibleBotNames];
